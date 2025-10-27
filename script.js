@@ -1,9 +1,9 @@
-// Прелоадер
+
 window.addEventListener("load", () => {
   document.getElementById("preloader").style.display = "none";
 });
 
-// Бургер-меню
+
 const burger = document.getElementById("burger");
 const nav = document.getElementById("nav");
 
@@ -12,14 +12,14 @@ burger.addEventListener("click", () => {
   nav.classList.toggle("show");
 });
 
-// Прогресс-бар
+
 window.addEventListener("scroll", () => {
   const bar = document.getElementById("progress-bar");
   const scrolled = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
   bar.style.width = scrolled + "%";
 });
 
-// Появление при скролле
+
 const faders = document.querySelectorAll(".fade-in");
 const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => {
@@ -28,7 +28,7 @@ const observer = new IntersectionObserver(entries => {
 });
 faders.forEach(fader => observer.observe(fader));
 
-// Анимация чисел
+
 const counters = document.querySelectorAll(".count");
 const speed = 200;
 counters.forEach(counter => {
@@ -47,7 +47,7 @@ counters.forEach(counter => {
   });
 });
 
-// Эффект печати текста
+
 const text = "WanderWave — Путешествия без границ";
 let i = 0;
 function typeWriter() {
@@ -59,7 +59,7 @@ function typeWriter() {
 }
 window.onload = typeWriter;
 
-// Ripple
+
 document.querySelectorAll(".ripple").forEach(btn => {
   btn.addEventListener("click", e => {
     const circle = document.createElement("span");
@@ -72,12 +72,11 @@ document.querySelectorAll(".ripple").forEach(btn => {
   });
 });
 
-// Аккордеон
+
 document.querySelectorAll(".accordion button").forEach(btn => {
   btn.addEventListener("click", () => btn.classList.toggle("active"));
 });
 
-// Проверка формы
 const form = document.getElementById("contact-form");
 form.addEventListener("submit", e => {
   e.preventDefault();
@@ -91,3 +90,4 @@ form.addEventListener("submit", e => {
   });
   if (valid) alert("Сообщение отправлено!");
 });
+
